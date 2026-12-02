@@ -61,3 +61,5 @@ a{color:var(--acc)}
 .herotext{padding:28px 20px 44px}
 .heroglass{max-width:none;padding:24px 22px;background:var(--glass)}
 }
+.intro{margin:-8px 0 28px;max-width:680px;color:var(--mute);font-size:18px}
+.outro{margin:28px 0 0;max-width:680px;color:var(--text);font-size:18px;border-left:2px solid var(--acc2);padding-left:16px}
