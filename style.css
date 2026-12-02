@@ -44,3 +44,5 @@ a{color:var(--acc2)}
 .skills li{position:relative;padding-left:22px;color:var(--mute);font-size:16px}
 .skills li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:2px;background:linear-gradient(135deg,var(--acc),var(--acc2))}
 @media (max-width:760px){.bio{grid-template-columns:1fr}}
+.portrait{display:block;width:calc(100% + 56px);max-width:none;height:auto;aspect-ratio:1/1;object-fit:cover;margin:-28px -28px 22px;border-radius:10px 10px 0 0}
+@media (max-width:760px){.portrait{max-height:420px;object-position:center 25%}}
