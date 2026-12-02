@@ -25,7 +25,7 @@ h3{margin:0 0 12px;font-size:21px}
 .why div{border-left:2px solid var(--acc2);padding-left:16px}
 .why h3{font-size:17px;margin-bottom:6px}
 .why p{margin:0;color:var(--mute);font-size:16px}
-footer{border-top:1px solid var(--soft);padding:32px 0 40px;color:var(--mute);font-size:14px}
+footer{border-top:0;padding:0 0 40px;color:var(--mute);font-size:14px;margin-top:24px}
 footer p{margin:0 0 6px}
 a{color:var(--acc)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
@@ -64,3 +64,4 @@ a{color:var(--acc)}
 .intro{margin:-8px 0 28px;max-width:680px;color:var(--mute);font-size:18px}
 .outro{margin:28px 0 0;max-width:680px;color:var(--text);font-size:18px;border-left:2px solid var(--acc2);padding-left:16px}
 .aibanner{display:block;width:100%;height:auto;border-radius:var(--r);border:1px solid var(--line);margin:0 0 28px;box-shadow:0 10px 40px rgba(0,0,0,.4),0 0 60px rgba(184,103,47,.14)}
+.footerart{display:block;width:100%;height:auto;min-height:110px;object-fit:cover;object-position:center;margin:0 0 28px}
