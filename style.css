@@ -46,3 +46,4 @@ a{color:var(--acc)}
 @media (max-width:760px){.bio{grid-template-columns:1fr}}
 .portrait{display:block;width:calc(100% + 56px);max-width:none;height:auto;aspect-ratio:1/1;object-fit:cover;margin:-28px -28px 22px;border-radius:0}
 @media (max-width:760px){.portrait{max-height:420px;object-position:center 25%}}
+.heroimg{border-radius:var(--r);border:1px solid var(--line);box-shadow:0 10px 40px rgba(0,0,0,.45),0 0 60px rgba(184,103,47,.18)}
