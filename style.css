@@ -64,4 +64,4 @@ a{color:var(--acc)}
 .intro{margin:-8px 0 28px;max-width:680px;color:var(--mute);font-size:18px}
 .outro{margin:28px 0 0;max-width:680px;color:var(--text);font-size:18px;border-left:2px solid var(--acc2);padding-left:16px}
 .aibanner{display:block;width:100%;height:auto;border-radius:var(--r);border:1px solid var(--line);margin:0 0 28px;box-shadow:0 10px 40px rgba(0,0,0,.4),0 0 60px rgba(184,103,47,.14)}
-.footerart{display:block;width:100%;height:auto;min-height:110px;object-fit:cover;object-position:center;margin:0 0 28px}
+.footerart{display:block;width:100%;height:auto;margin:0 0 24px}
